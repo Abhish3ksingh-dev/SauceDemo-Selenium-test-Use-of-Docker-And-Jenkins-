@@ -1,4 +1,3 @@
-@'
 pipeline {
     agent any
 
@@ -10,19 +9,19 @@ pipeline {
     stages {
         stage('Checkout') {
             steps {
-                git branch: 'main', url: 'https://github.com/Abhish3ksingh-dev/saucedemo-selenium-tests.git'
+                git branch: 'main', url: 'https://github.com/Abhish3ksingh-dev/SauceDemo-Selenium-test-Use-of-Docker-And-Jenkins-.git'
             }
         }
 
         stage('Build') {
             steps {
-                sh 'mvn clean compile'
+                bat 'mvn clean compile'
             }
         }
 
         stage('Run Selenium Tests') {
             steps {
-                sh 'mvn test'
+                bat 'mvn test'
             }
         }
 
@@ -45,4 +44,3 @@ pipeline {
         }
     }
 }
-'@ | Set-Content -Path Jenkinsfile -Encoding UTF8
