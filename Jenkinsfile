@@ -1,16 +1,16 @@
+@'
 pipeline {
     agent any
 
     tools {
-        maven 'Maven3'   // Configure this name in Jenkins > Global Tool Configuration
-        jdk 'JDK17'      // Configure this name in Jenkins > Global Tool Configuration
+        maven 'Maven3'
+        jdk 'JDK17'
     }
 
     stages {
         stage('Checkout') {
             steps {
-                // Replace with your actual GitHub repo URL
-                git branch: 'main', url: 'https://github.com/YOUR_USERNAME/saucedemo-selenium-tests.git'
+                git branch: 'main', url: 'https://github.com/Abhish3ksingh-dev/saucedemo-selenium-tests.git'
             }
         }
 
@@ -28,15 +28,14 @@ pipeline {
 
         stage('Archive Reports') {
             steps {
-                // Save TestNG results and any failure screenshots as build artifacts
-                archiveArtifacts artifacts: 'test-output/**, screenshots/**', allowEmptyArchive: true
+                archiveArtifacts artifacts: 'target/surefire-reports/**, screenshots/**', allowEmptyArchive: true
             }
         }
     }
 
     post {
         always {
-            junit testResults: 'test-output/testng-results.xml', allowEmptyResults: true
+            junit testResults: 'target/surefire-reports/*.xml', allowEmptyResults: true
         }
         success {
             echo 'Build succeeded - all Selenium UI tests passed.'
@@ -46,3 +45,4 @@ pipeline {
         }
     }
 }
+'@ | Set-Content -Path Jenkinsfile -Encoding UTF8
