@@ -1,0 +1,279 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="12" passed="12" failed="0" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2026-07-02T14:47:13 IST" name="SauceDemoTestSuite" finished-at="2026-07-02T14:47:44 IST" duration-ms="30587">
+    <groups>
+    </groups>
+    <test started-at="2026-07-02T14:47:13 IST" name="SauceDemoUITests" finished-at="2026-07-02T14:47:44 IST" duration-ms="30587">
+      <class name="tests.LoginTest">
+        <test-method is-config="true" signature="setUp()[pri:0, instance:tests.LoginTest@65d6b83b]" started-at="2026-07-02T14:47:13 IST" name="setUp" finished-at="2026-07-02T14:47:14 IST" duration-ms="1195" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="testEmptyUsername()[pri:0, instance:tests.LoginTest@65d6b83b]" started-at="2026-07-02T14:47:14 IST" name="testEmptyUsername" description="Empty username field should show required-field error" finished-at="2026-07-02T14:47:16 IST" duration-ms="1622" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testEmptyUsername -->
+        <test-method is-config="true" signature="tearDown(org.testng.ITestResult)[pri:0, instance:tests.LoginTest@65d6b83b]" started-at="2026-07-02T14:47:16 IST" name="tearDown" finished-at="2026-07-02T14:47:16 IST" duration-ms="126" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=testEmptyUsername status=SUCCESS method=LoginTest.testEmptyUsername()[pri:0, instance:tests.LoginTest@65d6b83b] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setUp()[pri:0, instance:tests.LoginTest@65d6b83b]" started-at="2026-07-02T14:47:16 IST" name="setUp" finished-at="2026-07-02T14:47:17 IST" duration-ms="603" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="testInvalidLogin()[pri:0, instance:tests.LoginTest@65d6b83b]" started-at="2026-07-02T14:47:17 IST" name="testInvalidLogin" description="Invalid password should show an error message and keep user on login page" finished-at="2026-07-02T14:47:18 IST" duration-ms="1501" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testInvalidLogin -->
+        <test-method is-config="true" signature="tearDown(org.testng.ITestResult)[pri:0, instance:tests.LoginTest@65d6b83b]" started-at="2026-07-02T14:47:18 IST" name="tearDown" finished-at="2026-07-02T14:47:18 IST" duration-ms="102" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=testInvalidLogin status=SUCCESS method=LoginTest.testInvalidLogin()[pri:0, instance:tests.LoginTest@65d6b83b] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setUp()[pri:0, instance:tests.LoginTest@65d6b83b]" started-at="2026-07-02T14:47:18 IST" name="setUp" finished-at="2026-07-02T14:47:19 IST" duration-ms="611" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="testLockedOutUser()[pri:0, instance:tests.LoginTest@65d6b83b]" started-at="2026-07-02T14:47:19 IST" name="testLockedOutUser" description="Locked out user should be blocked with a clear error message" finished-at="2026-07-02T14:47:21 IST" duration-ms="1569" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testLockedOutUser -->
+        <test-method is-config="true" signature="tearDown(org.testng.ITestResult)[pri:0, instance:tests.LoginTest@65d6b83b]" started-at="2026-07-02T14:47:21 IST" name="tearDown" finished-at="2026-07-02T14:47:21 IST" duration-ms="123" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=testLockedOutUser status=SUCCESS method=LoginTest.testLockedOutUser()[pri:0, instance:tests.LoginTest@65d6b83b] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setUp()[pri:0, instance:tests.LoginTest@65d6b83b]" started-at="2026-07-02T14:47:21 IST" name="setUp" finished-at="2026-07-02T14:47:21 IST" duration-ms="614" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="testValidLogin()[pri:0, instance:tests.LoginTest@65d6b83b]" started-at="2026-07-02T14:47:21 IST" name="testValidLogin" description="Valid login should land user on the Products/Inventory page" finished-at="2026-07-02T14:47:23 IST" duration-ms="1520" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testValidLogin -->
+        <test-method is-config="true" signature="tearDown(org.testng.ITestResult)[pri:0, instance:tests.LoginTest@65d6b83b]" started-at="2026-07-02T14:47:23 IST" name="tearDown" finished-at="2026-07-02T14:47:23 IST" duration-ms="143" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=testValidLogin status=SUCCESS method=LoginTest.testValidLogin()[pri:0, instance:tests.LoginTest@65d6b83b] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+      </class> <!-- tests.LoginTest -->
+      <class name="tests.InventoryTest">
+        <test-method is-config="true" signature="setUp()[pri:0, instance:tests.InventoryTest@6ac13091]" started-at="2026-07-02T14:47:23 IST" name="setUp" finished-at="2026-07-02T14:47:24 IST" duration-ms="613" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method is-config="true" signature="loginFirst()[pri:0, instance:tests.InventoryTest@6ac13091]" started-at="2026-07-02T14:47:24 IST" name="loginFirst" finished-at="2026-07-02T14:47:25 IST" duration-ms="1523" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- loginFirst -->
+        <test-method signature="testAddToCart()[pri:0, instance:tests.InventoryTest@6ac13091]" started-at="2026-07-02T14:47:25 IST" name="testAddToCart" description="Adding a product to cart should update the cart badge count" finished-at="2026-07-02T14:47:25 IST" duration-ms="89" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testAddToCart -->
+        <test-method is-config="true" signature="tearDown(org.testng.ITestResult)[pri:0, instance:tests.InventoryTest@6ac13091]" started-at="2026-07-02T14:47:25 IST" name="tearDown" finished-at="2026-07-02T14:47:25 IST" duration-ms="109" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=testAddToCart status=SUCCESS method=InventoryTest.testAddToCart()[pri:0, instance:tests.InventoryTest@6ac13091] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setUp()[pri:0, instance:tests.InventoryTest@6ac13091]" started-at="2026-07-02T14:47:25 IST" name="setUp" finished-at="2026-07-02T14:47:26 IST" duration-ms="611" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method is-config="true" signature="loginFirst()[pri:0, instance:tests.InventoryTest@6ac13091]" started-at="2026-07-02T14:47:26 IST" name="loginFirst" finished-at="2026-07-02T14:47:27 IST" duration-ms="1491" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- loginFirst -->
+        <test-method signature="testLogout()[pri:0, instance:tests.InventoryTest@6ac13091]" started-at="2026-07-02T14:47:27 IST" name="testLogout" description="Hamburger menu should allow user to log out successfully" finished-at="2026-07-02T14:47:28 IST" duration-ms="628" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testLogout -->
+        <test-method is-config="true" signature="tearDown(org.testng.ITestResult)[pri:0, instance:tests.InventoryTest@6ac13091]" started-at="2026-07-02T14:47:28 IST" name="tearDown" finished-at="2026-07-02T14:47:28 IST" duration-ms="129" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=testLogout status=SUCCESS method=InventoryTest.testLogout()[pri:0, instance:tests.InventoryTest@6ac13091] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setUp()[pri:0, instance:tests.InventoryTest@6ac13091]" started-at="2026-07-02T14:47:28 IST" name="setUp" finished-at="2026-07-02T14:47:29 IST" duration-ms="608" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method is-config="true" signature="loginFirst()[pri:0, instance:tests.InventoryTest@6ac13091]" started-at="2026-07-02T14:47:29 IST" name="loginFirst" finished-at="2026-07-02T14:47:30 IST" duration-ms="1477" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- loginFirst -->
+        <test-method signature="testProductCount()[pri:0, instance:tests.InventoryTest@6ac13091]" started-at="2026-07-02T14:47:30 IST" name="testProductCount" description="Inventory page should display all 6 products" finished-at="2026-07-02T14:47:30 IST" duration-ms="13" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testProductCount -->
+        <test-method is-config="true" signature="tearDown(org.testng.ITestResult)[pri:0, instance:tests.InventoryTest@6ac13091]" started-at="2026-07-02T14:47:30 IST" name="tearDown" finished-at="2026-07-02T14:47:30 IST" duration-ms="126" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=testProductCount status=SUCCESS method=InventoryTest.testProductCount()[pri:0, instance:tests.InventoryTest@6ac13091] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setUp()[pri:0, instance:tests.InventoryTest@6ac13091]" started-at="2026-07-02T14:47:30 IST" name="setUp" finished-at="2026-07-02T14:47:31 IST" duration-ms="589" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method is-config="true" signature="loginFirst()[pri:0, instance:tests.InventoryTest@6ac13091]" started-at="2026-07-02T14:47:31 IST" name="loginFirst" finished-at="2026-07-02T14:47:32 IST" duration-ms="1431" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- loginFirst -->
+        <test-method signature="testSortProductsZtoA()[pri:0, instance:tests.InventoryTest@6ac13091]" started-at="2026-07-02T14:47:32 IST" name="testSortProductsZtoA" description="Sorting products Name (Z to A) should reorder the product list" finished-at="2026-07-02T14:47:33 IST" duration-ms="180" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testSortProductsZtoA -->
+        <test-method is-config="true" signature="tearDown(org.testng.ITestResult)[pri:0, instance:tests.InventoryTest@6ac13091]" started-at="2026-07-02T14:47:33 IST" name="tearDown" finished-at="2026-07-02T14:47:33 IST" duration-ms="121" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=testSortProductsZtoA status=SUCCESS method=InventoryTest.testSortProductsZtoA()[pri:0, instance:tests.InventoryTest@6ac13091] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+      </class> <!-- tests.InventoryTest -->
+      <class name="tests.CartTest">
+        <test-method is-config="true" signature="setUp()[pri:0, instance:tests.CartTest@4b14c583]" started-at="2026-07-02T14:47:33 IST" name="setUp" finished-at="2026-07-02T14:47:33 IST" duration-ms="593" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method is-config="true" signature="loginAndAddItem()[pri:0, instance:tests.CartTest@4b14c583]" started-at="2026-07-02T14:47:33 IST" name="loginAndAddItem" finished-at="2026-07-02T14:47:35 IST" duration-ms="1622" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- loginAndAddItem -->
+        <test-method signature="testCartShowsAddedItem()[pri:0, instance:tests.CartTest@4b14c583]" started-at="2026-07-02T14:47:35 IST" name="testCartShowsAddedItem" description="Cart page should reflect item added from inventory page" finished-at="2026-07-02T14:47:35 IST" duration-ms="55" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testCartShowsAddedItem -->
+        <test-method is-config="true" signature="tearDown(org.testng.ITestResult)[pri:0, instance:tests.CartTest@4b14c583]" started-at="2026-07-02T14:47:35 IST" name="tearDown" finished-at="2026-07-02T14:47:35 IST" duration-ms="134" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=testCartShowsAddedItem status=SUCCESS method=CartTest.testCartShowsAddedItem()[pri:0, instance:tests.CartTest@4b14c583] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setUp()[pri:0, instance:tests.CartTest@4b14c583]" started-at="2026-07-02T14:47:35 IST" name="setUp" finished-at="2026-07-02T14:47:36 IST" duration-ms="591" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method is-config="true" signature="loginAndAddItem()[pri:0, instance:tests.CartTest@4b14c583]" started-at="2026-07-02T14:47:36 IST" name="loginAndAddItem" finished-at="2026-07-02T14:47:37 IST" duration-ms="1487" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- loginAndAddItem -->
+        <test-method signature="testContinueShopping()[pri:0, instance:tests.CartTest@4b14c583]" started-at="2026-07-02T14:47:37 IST" name="testContinueShopping" description="Continue Shopping button should navigate back to inventory page" finished-at="2026-07-02T14:47:37 IST" duration-ms="110" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testContinueShopping -->
+        <test-method is-config="true" signature="tearDown(org.testng.ITestResult)[pri:0, instance:tests.CartTest@4b14c583]" started-at="2026-07-02T14:47:37 IST" name="tearDown" finished-at="2026-07-02T14:47:37 IST" duration-ms="138" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=testContinueShopping status=SUCCESS method=CartTest.testContinueShopping()[pri:0, instance:tests.CartTest@4b14c583] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setUp()[pri:0, instance:tests.CartTest@4b14c583]" started-at="2026-07-02T14:47:37 IST" name="setUp" finished-at="2026-07-02T14:47:38 IST" duration-ms="584" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method is-config="true" signature="loginAndAddItem()[pri:0, instance:tests.CartTest@4b14c583]" started-at="2026-07-02T14:47:38 IST" name="loginAndAddItem" finished-at="2026-07-02T14:47:40 IST" duration-ms="1560" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- loginAndAddItem -->
+        <test-method signature="testRemoveItemFromCart()[pri:0, instance:tests.CartTest@4b14c583]" started-at="2026-07-02T14:47:40 IST" name="testRemoveItemFromCart" description="Removing item from cart should empty the cart" finished-at="2026-07-02T14:47:40 IST" duration-ms="84" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testRemoveItemFromCart -->
+        <test-method is-config="true" signature="tearDown(org.testng.ITestResult)[pri:0, instance:tests.CartTest@4b14c583]" started-at="2026-07-02T14:47:40 IST" name="tearDown" finished-at="2026-07-02T14:47:40 IST" duration-ms="136" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=testRemoveItemFromCart status=SUCCESS method=CartTest.testRemoveItemFromCart()[pri:0, instance:tests.CartTest@4b14c583] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+      </class> <!-- tests.CartTest -->
+      <class name="tests.CheckoutTest">
+        <test-method is-config="true" signature="setUp()[pri:0, instance:tests.CheckoutTest@65466a6a]" started-at="2026-07-02T14:47:40 IST" name="setUp" finished-at="2026-07-02T14:47:40 IST" duration-ms="594" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method is-config="true" signature="loginAddItemAndGoToCart()[pri:0, instance:tests.CheckoutTest@65466a6a]" started-at="2026-07-02T14:47:40 IST" name="loginAddItemAndGoToCart" finished-at="2026-07-02T14:47:42 IST" duration-ms="2012" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- loginAddItemAndGoToCart -->
+        <test-method signature="testCheckoutMissingInfo()[pri:0, instance:tests.CheckoutTest@65466a6a]" started-at="2026-07-02T14:47:42 IST" name="testCheckoutMissingInfo" description="Checkout should block progress and show error when required fields are empty" finished-at="2026-07-02T14:47:44 IST" duration-ms="1185" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testCheckoutMissingInfo -->
+        <test-method is-config="true" signature="tearDown(org.testng.ITestResult)[pri:0, instance:tests.CheckoutTest@65466a6a]" started-at="2026-07-02T14:47:44 IST" name="tearDown" finished-at="2026-07-02T14:47:44 IST" duration-ms="183" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=testCheckoutMissingInfo status=SUCCESS method=CheckoutTest.testCheckoutMissingInfo()[pri:0, instance:tests.CheckoutTest@65466a6a] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+      </class> <!-- tests.CheckoutTest -->
+    </test> <!-- SauceDemoUITests -->
+  </suite> <!-- SauceDemoTestSuite -->
+</testng-results>
